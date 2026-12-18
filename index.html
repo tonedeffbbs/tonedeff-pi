@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ToneDeff BBS for Raspberry Pi</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; padding: 2rem 1rem;
+    background: #000; color: #c0c0c0;
+    font: 16px/1.5 "Cascadia Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  }
+  main {
+    max-width: 46rem; margin: 0 auto; padding: 1.5rem 2rem;
+    border: 3px double #555;
+  }
+  h1 {
+    margin: 0 0 .25rem; text-align: center; letter-spacing: .5em;
+    color: #ffff55; font-size: 1.5rem; font-weight: bold;
+  }
+  .tagline { text-align: center; color: #fff; margin: 0 0 1.5rem; }
+  h2 {
+    color: #fff; font-size: 1rem; text-transform: uppercase; letter-spacing: .15em;
+    border-top: 3px double #555; padding-top: 1rem; margin-top: 1.5rem;
+  }
+  a { color: #55ffff; }
+  .button {
+    display: block; margin: 1rem auto; padding: .9rem 1.5rem; width: max-content;
+    background: #ffff55; color: #000; font-weight: bold; text-decoration: none;
+    border: 0;
+  }
+  .button:hover, .button:focus { background: #fff; outline: 2px solid #ffff55; }
+  code {
+    display: block; padding: .5rem .75rem; overflow-x: auto;
+    background: #111; color: #fff; border-left: 3px solid #555;
+  }
+  ol { padding-left: 1.5rem; }
+  li { margin: .4rem 0; }
+  .key { color: #ffff55; }
+  .dim { color: #808080; }
+</style>
+</head>
+<body>
+<main>
+  <h1>TONEDEFF</h1>
+  <p class="tagline">A classic-style BBS for the Raspberry Pi</p>
+
+  <p>Ready-to-flash Raspberry Pi OS Lite (64-bit) with the ToneDeff BBS, three
+  door games and settings tuned for the Raspberry Pi Zero 2 W.</p>
+
+  <a class="button" href="rpi-imager://open?repo=https://tonedeffbbs.github.io/tonedeff-pi/os_list.json">Open in Raspberry Pi Imager</a>
+  <p class="dim" style="text-align:center">Needs <a href="https://www.raspberrypi.com/software/">Raspberry Pi Imager</a> 2.0.3 or later.</p>
+
+  <h2>If the button does nothing</h2>
+  <p>In Imager, choose <span class="key">App Options</span>, then
+  <span class="key">Content Repository</span>, and paste:</p>
+  <code>https://tonedeffbbs.github.io/tonedeff-pi/os_list.json</code>
+
+  <h2>Flash it</h2>
+  <ol>
+    <li>Choose your Raspberry Pi, then <span class="key">ToneDeff BBS</span>, then your card.</li>
+    <li>When Imager offers to customise the settings, say yes: a hostname, a
+    username and password, your Wi-Fi <strong>with its country</strong>, and SSH on.</li>
+    <li>Write the card, boot the Pi and give it a few minutes the first time.</li>
+  </ol>
+
+  <h2>Set up your BBS</h2>
+  <p>SSH in with the username you chose, then run the setup screen:</p>
+  <code>ssh you@mybbs.local<br>sudo tonedeff-setup</code>
+  <p>Then call it from any computer on your network:</p>
+  <code>ssh -p 2222 guest@mybbs.local</code>
+
+  <h2>Good to know</h2>
+  <p>The image holds no keys, accounts or passwords: each Pi makes its own.
+  ToneDeff is in early development, so its firewall admits only your own
+  network until internet hardening is complete.</p>
+  <p class="dim">Images, checksums and release notes:
+  <a href="https://github.com/tonedeffbbs/tonedeff-pi/releases">releases</a> ·
+  <a href="https://github.com/tonedeffbbs/tonedeff-pi">instructions</a></p>
+</main>
+</body>
+</html>

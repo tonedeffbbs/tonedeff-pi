@@ -1,0 +1,34 @@
+{
+  "imager": {
+    "devices": [
+      {
+        "name": "Raspberry Pi Zero 2 W",
+        "tags": [
+          "pi3-64bit"
+        ],
+        "default": true,
+        "description": "Raspberry Pi Zero 2 W",
+        "matching_type": "inclusive",
+        "capabilities": []
+      }
+    ]
+  },
+  "os_list": [
+    {
+      "name": "ToneDeff BBS 026",
+      "description": "A classic-style BBS on Raspberry Pi OS Lite (64-bit). After the first boot, SSH in and run: sudo tonedeff-setup",
+      "url": "https://github.com/tonedeffbbs/tonedeff-pi/releases/download/026/tonedeff-026-e4e93c0-rpi-arm64.img.xz",
+      "extract_size": 3388997632,
+      "extract_sha256": "3a0063dda4938b4c3281e750cd5ab87918fa42352a205fe9f2c1c5aa29412417",
+      "image_download_size": 637478800,
+      "image_download_sha256": "f2a5896acccde0aeb6b89e796df30f1d3a051379659b37eefaa5fc0a69cb5cec",
+      "release_date": "2026-12-18",
+      "init_format": "cloudinit-rpi",
+      "devices": [
+        "pi3-64bit",
+        "pi4-64bit",
+        "pi5-64bit"
+      ]
+    }
+  ]
+}
