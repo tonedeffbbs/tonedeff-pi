@@ -77,13 +77,43 @@ Press **L** and log in with your SysOp username and password. On the Pi,
 `tonedeff user list`, `tonedeff backup` and `tonedeff audit list` are the
 everyday admin commands.
 
+## Keep it up to date
+
+New releases come out here. To upgrade, keeping your BBS:
+
+```sh
+sudo tonedeff-upgrade --check    # is there a newer one?
+sudo tonedeff-upgrade            # upgrade (asks first)
+sudo tonedeff-upgrade --wait     # wait for callers to leave first
+sudo tonedeff-upgrade --rollback # go back to the version before
+```
+
+It checks the download, backs up your BBS, switches, restarts, and goes
+back by itself if the new version does not come up.
+
+Your BBS is also backed up every night at 03:30; the newest 7 backups are
+in `/srv/tonedeff/mybbs/backups`. SD cards fail: copy one to another
+machine now and then.
+
+## Report a problem
+
+Run this on the Pi, look inside the file it makes, and attach it to a new
+[issue](../../issues/new/choose):
+
+```sh
+sudo tonedeff-report
+```
+
+It holds the versions, your Pi model, memory, the BBS's recent log and
+settings, and no passwords, keys or accounts; addresses are masked.
+
 ## What's in the image
 
 - ToneDeff, with the door games Bone Dice, Dead Frequency and Grave Robber.
 - The BBS runs as its own `tonedeff` account in a restricted system service,
   capped at 300 MB of memory. It lives in `/srv/tonedeff/mybbs`.
-- Bluetooth, camera and display detection are off; the system log is kept in
-  memory, at most 16 MB, to spare the card.
+- Bluetooth, camera and display detection are off; the system log is kept
+  on the card, at most 16 MB.
 - A firewall (`/etc/nftables.conf`) that lets in only private networks.
 
 The image contains no keys, accounts or passwords. Each Pi makes its own SSH

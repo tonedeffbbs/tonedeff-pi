@@ -15,14 +15,14 @@
   },
   "os_list": [
     {
-      "name": "ToneDeff BBS 027",
+      "name": "ToneDeff BBS 030",
       "description": "A classic-style BBS on Raspberry Pi OS Lite (64-bit). After the first boot, SSH in and run: sudo tonedeff-setup",
-      "url": "https://github.com/tonedeffbbs/tonedeff-pi/releases/download/027/tonedeff-027-4cdf4ec-rpi-arm64.img.xz",
+      "url": "https://github.com/tonedeffbbs/tonedeff-pi/releases/download/030/tonedeff-030-ea1be17-rpi-arm64.img.xz",
       "extract_size": 3388997632,
-      "extract_sha256": "ba2992bced0c4fd7e4195f1cef34fed3e15d58dabadccd3cf4e0fe8ffa2b078e",
-      "image_download_size": 637477684,
-      "image_download_sha256": "58fb4929de8967add83b7e69d0b16882ef8ac5329a0d113b9f8954b6e2865214",
-      "release_date": "2026-12-18",
+      "extract_sha256": "c250285a03d91de9a3649db134f1087b129dba14fadd3a746f99ccc3ed53400c",
+      "image_download_size": 637538472,
+      "image_download_sha256": "ac80debd72c12ef3b622b4427d2ab5409031d3a3ede85decd7457c8d348e921b",
+      "release_date": "2026-12-21",
       "init_format": "cloudinit-rpi",
       "devices": [
         "pi3-64bit",
