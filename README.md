@@ -10,6 +10,46 @@ are attached to this repository's [releases](../../releases). This repository
 holds the instructions and the catalogue that Raspberry Pi Imager reads; the
 ToneDeff source code is not published yet.
 
+## Screenshots
+
+A ToneDeff BBS on a Raspberry Pi Zero 2 W. Click a picture for full size.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="docs/images/01-main-menu.png"><img src="docs/images/01-main-menu.png" alt="Main menu under a green block-letter ToneDeff Pi Micro logo, with the caller's details, who is on line, the last callers and the menu keys"></a>
+      <br><sub><b>Main Menu — Classic BBS Experience</b></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="docs/images/02-message-boards.png"><img src="docs/images/02-message-boards.png" alt="List of five message boards, General, Tech, Introductions, Games and SysOp, with their posts and dates"></a>
+      <br><sub><b>Message Boards — Conversations and Community</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="docs/images/03-one-liners.png"><img src="docs/images/03-one-liners.png" alt="One-liner wall with six short messages left by callers"></a>
+      <br><sub><b>One-Liners — Old-School Social Interaction</b></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="docs/images/04-door-games-menu.png"><img src="docs/images/04-door-games-menu.png" alt="Door games menu listing six games, each with its kind, how many are playing and whether it is open"></a>
+      <br><sub><b>Door Games — Built-In Entertainment</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="docs/images/05-sysop-console.png"><img src="docs/images/05-sysop-console.png" alt="SysOp console showing system details, today's activity, who is on line and the administration keys"></a>
+      <br><sub><b>SysOp Console — System Administration</b></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="docs/images/06-terminal-settings.png"><img src="docs/images/06-terminal-settings.png" alt="Terminal settings with the connection details and a choice of modem speeds from 300 to 57600 bps"></a>
+      <br><sub><b>Terminal Settings — Connection Customization</b></sub>
+    </td>
+  </tr>
+</table>
+
+Bone Dice, Dead Frequency and Grave Robber come with the image; this BBS's
+SysOp added the other games shown.
+
 ## You need
 
 - A Raspberry Pi Zero 2 W (the smallest Pi it supports), or a Pi 3, 4 or 5.
